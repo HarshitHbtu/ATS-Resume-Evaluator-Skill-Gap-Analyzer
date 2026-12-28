@@ -1,4 +1,4 @@
-# 📄 Resume Score Generator
+# 📄 ATS Resume Evaluator & Skill Gap Analyzer
 
 An web application that analyzes a resume against a Job Description and generates an **ATS compatibility score** using NLP and semantic similarity.
 
